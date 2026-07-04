@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="settings">
+      <label>Primary Color:</label>
+      <input type="color" id="primaryColor" value="#d6a5b4" />
+    </div>
+
+    <div class="resume">
+      <div class="left-panel">
+        <input type="file" id="profilePic" accept="image/*" />
+
+        <img
+          id="profileImage"
+          src="https://via.placeholder.com/100"
+          alt="Profile"
+        />
+
+        <h1 contenteditable="true" id="name">Your Name</h1>
+
+        <p contenteditable="true" id="title">Your Profession</p>
+
+        <h2>Career Objective</h2>
+
+        <p contenteditable="true" id="about">Write Your Career Objective</p>
+
+        <h2>Contact</h2>
+
+        <p contenteditable="true" id="contact">
+          Phone: 1234567890 <br />
+          Email: example@mail.com
+        </p>
+      </div>
+
+      <div class="right-panel">
+        <h2>Education</h2>
+
+        <p contenteditable="true" id="education">Your University, Year</p>
+
+        <h2>Technical Skills</h2>
+
+        <p contenteditable="true" id="technicalSkills">
+          Your Technical Skills...
+        </p>
+
+        <h2>Projects</h2>
+
+        <p contenteditable="true" id="projects">Your Projects</p>
+
+        <h2>Hobbies</h2>
+
+        <p contenteditable="true" id="hobbies">Add Your Hobbies</p>
+      </div>
+    </div>
+
+    <button onclick="printResume()">Print / Save as PDF</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
